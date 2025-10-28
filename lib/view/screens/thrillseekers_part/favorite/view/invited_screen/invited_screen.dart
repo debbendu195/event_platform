@@ -1,5 +1,6 @@
 import 'package:event_platform/view/components/custom_royel_appbar/custom_royel_appbar.dart';
 import 'package:flutter/material.dart';
+import 'package:get/get.dart';
 import '../../../../../../utils/app_colors/app_colors.dart';
 import '../../../../../components/custom_button/custom_button.dart';
 import '../../../../../components/custom_gradient/custom_gradient.dart';
@@ -21,7 +22,7 @@ class _InvitedScreenState extends State<InvitedScreen> {
     return CustomGradient(
       child: Scaffold(
         backgroundColor: Colors.transparent,
-        appBar: CustomRoyelAppbar(leftIcon: true, titleName: "Invited",),
+        appBar: CustomRoyelAppbar(leftIcon: true, titleName: "invite".tr,),
         body: SingleChildScrollView(
           child: Padding(
             padding: const EdgeInsets.symmetric(vertical: 21,horizontal: 20),
@@ -73,7 +74,7 @@ class _InvitedScreenState extends State<InvitedScreen> {
                   onTap: (){
                     Navigator.pop(context);
                   },
-                  title: "Send invite (8)",
+                  title: "sendInvite".tr,
                 )
               ],
             ),

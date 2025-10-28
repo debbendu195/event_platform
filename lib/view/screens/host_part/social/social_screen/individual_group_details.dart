@@ -37,7 +37,7 @@ class IndividualGroupDetails extends StatelessWidget {
     return CustomGradient(
       child: Scaffold(
         backgroundColor: Colors.transparent,
-        appBar: CustomRoyelAppbar(leftIcon: true, titleName: 'Group Details'),
+        appBar: CustomRoyelAppbar(leftIcon: true, titleName: 'groupDetails'.tr),
         body: SingleChildScrollView(
           padding: EdgeInsets.symmetric(vertical: 10, horizontal: 10),
           child: Obx(() {
@@ -89,7 +89,7 @@ class IndividualGroupDetails extends StatelessWidget {
                               mainAxisAlignment: MainAxisAlignment.start,
                               children: [
                                 CustomText(
-                                  text: 'Public Group',
+                                  text: 'publicGroup'.tr,
                                   fontSize: 14.sp,
                                   fontWeight: FontWeight.w400,
                                 ),
@@ -100,7 +100,7 @@ class IndividualGroupDetails extends StatelessWidget {
                                     Icon(Icons.groups, color: AppColors.black,),
                                     SizedBox(width: 5),
                                     CustomText(
-                                      text: '${1} members',
+                                      text: '${1} members'.tr,
                                       color: AppColors.black,
                                       fontSize: 14.sp,
                                       fontWeight: FontWeight.w400,
@@ -130,7 +130,7 @@ class IndividualGroupDetails extends StatelessWidget {
                                       Icon(Icons.group),
                                       SizedBox(width: 5),
                                       CustomText(
-                                        text: 'Joined',
+                                        text: 'joined'.tr,
                                         fontSize: 16,
                                         fontWeight: FontWeight.w700,
                                       ),
@@ -160,7 +160,7 @@ class IndividualGroupDetails extends StatelessWidget {
                                         ),
                                         SizedBox(width: 5),
                                         CustomText(
-                                          text: 'Invite',
+                                          text: 'invite'.tr,
                                           color: AppColors.white,
                                           fontSize: 16,
                                           fontWeight: FontWeight.w700,
@@ -194,7 +194,7 @@ class IndividualGroupDetails extends StatelessWidget {
                                 onTap: () {
                                   Get.toNamed(AppRoutes.createPostLive,arguments: {"eventId": event.id});
                                 },
-                                hintText: 'Write Something....',
+                                hintText: 'writeSomething'.tr,
                                 hintStyle: TextStyle( color: AppColors.black_80,),
                                 fillColor: Colors.transparent,
                                 fieldBorderColor: Colors.black,

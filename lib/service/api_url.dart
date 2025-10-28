@@ -1,5 +1,5 @@
 class ApiUrl {
-  static const String baseUrl = "https://passengers-walk-gras-henderson.trycloudflare.com";
+  static const String baseUrl = "https://flights-views-franchise-cookies.trycloudflare.com";
   static const String imageUrl = "http://13.58.33.119:5000/";
   static String socketUrl = baseUrl;
   // server url :https://baghdad-spray-bryan-induced.trycloudflare.com

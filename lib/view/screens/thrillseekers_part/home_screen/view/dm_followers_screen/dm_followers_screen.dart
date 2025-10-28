@@ -65,9 +65,9 @@ class _DmFollowersScreenState extends State<DmFollowersScreen> {
       child: SafeArea(
         child: Scaffold(
           backgroundColor: Colors.transparent,
-          appBar: const CustomRoyelAppbar(
+          appBar: CustomRoyelAppbar(
             leftIcon: true,
-            titleName: "Followers",
+            titleName: "followers".tr,
           ),
           body: SingleChildScrollView(
             child: Padding(
@@ -86,7 +86,7 @@ class _DmFollowersScreenState extends State<DmFollowersScreen> {
                         size: 28,
                       ),
                     ),
-                    hintText: "Search",
+                    hintText: "search".tr,
                     hintStyle: const TextStyle(color: AppColors.black_02),
                   ),
                   const SizedBox(height: 20),
@@ -109,7 +109,7 @@ class _DmFollowersScreenState extends State<DmFollowersScreen> {
                     }
 
                     if (dmHomeController.followerList.isEmpty) {
-                      return const Center(child: Text("No followers found"));
+                      return Center(child: Text("noFollowersFound".tr));
                     }
 
                     return ListView.separated(

@@ -278,31 +278,31 @@ class _CreateScreenState extends State<CreateScreen> {
                                     crossAxisAlignment: CrossAxisAlignment.start,
                                     children: [
                                       CustomFormCard(
-                                        title: "Washroom",
-                                        hintText: "Enter Washroom location",
+                                        title: "washroom".tr,
+                                        hintText: "washroomDescription".tr,
                                         controller: homeController
                                             .washroomController.value,
                                       ),
                                       CustomFormCard(
-                                        title: "Hand Wash Station",
-                                        hintText: "Enter Hand Wash Station",
+                                        title: "handWashStation".tr,
+                                        hintText: "handWashStationDescription".tr,
                                         controller: homeController
                                             .handWashController.value,
                                       ),
                                       CustomFormCard(
-                                        title: "Smoking Zone",
-                                        hintText: "Enter Hand Wash Station",
+                                        title: "smokingZone".tr,
+                                        hintText: "smokingZoneDescription".tr,
                                         controller: homeController
                                             .smokingZoneController.value,
                                       ),
                                       CustomFormCard(
-                                        title: "Food Court",
-                                        hintText: "Enter Food Court Area",
+                                        title: "foodCourt".tr,
+                                        hintText: "foodCourtDescription".tr,
                                         controller: homeController.foodCourtController.value,
                                       ),
                                       CustomFormCard(
-                                        title: "Rest Area",
-                                        hintText: "Enter Rest Area",
+                                        title: "restArea".tr,
+                                        hintText: "restAreaDescription".tr,
                                         controller: homeController.restAreaController.value,
                                       ),
                                     ],
@@ -381,7 +381,7 @@ class _CreateScreenState extends State<CreateScreen> {
                           alignment: Alignment.topLeft,
                           child: CustomText(
                             textAlign: TextAlign.start,
-                            text: "Event Features",
+                            text: "eventFeatures".tr,
                             fontSize: 16.w,
                             fontWeight: FontWeight.w500,
                             bottom: 8.h,
@@ -462,7 +462,7 @@ class _CreateScreenState extends State<CreateScreen> {
                                       ),
                                       Expanded(
                                         child: CustomText(
-                                          text: "Audience & Settings",
+                                          text: "audienceAndSettings".tr,
                                           fontSize: 16,
                                           fontWeight: FontWeight.w400,
                                           textAlign: TextAlign.start,
@@ -498,7 +498,7 @@ class _CreateScreenState extends State<CreateScreen> {
                                       // Age Filter
                                       CustomText(
                                         textAlign: TextAlign.start,
-                                        text: "Age Filter",
+                                        text: "ageFilter".tr,
                                         fontSize: 16.w,
                                         fontWeight: FontWeight.w500,
                                       ),
@@ -569,8 +569,8 @@ class _CreateScreenState extends State<CreateScreen> {
                                       SizedBox(height: 10),
                                       ///Max Capacity
                                       CustomFormCard(
-                                        title: "Max Capacity",
-                                        hintText: "Leave empty for no limit",
+                                        title: "maxCapacity".tr,
+                                        hintText: "leaveEmptyForNoLimit".tr,
                                         controller: homeController.maxCapacityController.value,
                                         validator: (value) {
                                           if (value == null || value.trim().isEmpty) {return "Max capacity is required";}return null;},
@@ -580,7 +580,7 @@ class _CreateScreenState extends State<CreateScreen> {
                                       // Visibility
                                       CustomText(
                                         textAlign: TextAlign.start,
-                                        text: "Visibility",
+                                        text: "visibility".tr,
                                         fontSize: 16.w,
                                         fontWeight: FontWeight.w500,
                                       ),
@@ -596,7 +596,7 @@ class _CreateScreenState extends State<CreateScreen> {
                                               }
                                             },
                                           ),
-                                          const Text("Public"),
+                                          Text("public".tr),
                                           const SizedBox(width: 20),
                                           Radio(
                                             activeColor: AppColors.primary,
@@ -608,20 +608,20 @@ class _CreateScreenState extends State<CreateScreen> {
                                               }
                                             },
                                           ),
-                                          const Text("Private"),
+                                          Text("private".tr),
                                         ],
                                       ),
 
                                       SizedBox(height: 10),
 
                                       // Send email
-                                      const Text("Send a mail for specific person."),
+                                      Text("sendMailForSpecificPerson".tr),
                                       const SizedBox(height: 6),
                                       TextField(
                                         controller: homeController.emailController.value,
                                         decoration: InputDecoration(
                                           enabled: !homeController.isPublic.value,
-                                          hintText: "Write a email address",
+                                          hintText: "writeAEmailAddress".tr,
                                           border: OutlineInputBorder(
                                             borderRadius:
                                                 BorderRadius.circular(10),
@@ -692,7 +692,7 @@ class _CreateScreenState extends State<CreateScreen> {
                                               color: AppColors.primary),
                                           const SizedBox(width: 10),
                                           CustomText(
-                                            text: 'Media & Social',
+                                            text: 'mediaAndSocial'.tr,
                                             color: AppColors.black,
                                             fontWeight: FontWeight.w500,
                                             fontSize: 16.w,
@@ -794,7 +794,7 @@ class _CreateScreenState extends State<CreateScreen> {
                                               color: AppColors.primary),
                                           const SizedBox(width: 10),
                                           CustomText(
-                                            text: 'Notification',
+                                            text: 'notification'.tr,
                                             color: AppColors.black,
                                             fontWeight: FontWeight.w500,
                                             fontSize: 16.w,
@@ -890,7 +890,7 @@ class _CreateScreenState extends State<CreateScreen> {
                               showCustomSnackBar("Please correct errors in the form", isError: true,);
                             }
                           },
-                          title: "Submit",
+                          title: "submit".tr,
                         ),
 
                         SizedBox(height: 20.h),
@@ -928,7 +928,7 @@ class PointSystemWidget extends StatelessWidget {
           child: Row(
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: [
-              const Text("Point System",
+              Text("pointSystem".tr,
                   style:
                   TextStyle(fontWeight: FontWeight.w400, fontSize: 13)),
               Switch(
@@ -961,7 +961,7 @@ class PointSystemWidget extends StatelessWidget {
                   Row(
                     mainAxisAlignment: MainAxisAlignment.spaceBetween,
                     children: [
-                      const Text("People (Max 5)",
+                      Text("peopleMax".tr,
                           style: TextStyle(
                               fontSize: 13, fontWeight: FontWeight.w400)),
                       Row(
@@ -999,7 +999,7 @@ class PointSystemWidget extends StatelessWidget {
                   const SizedBox(height: 20),
 
                   // Point Slider
-                  const Text("Point", style: TextStyle(fontSize: 13, fontWeight: FontWeight.w400)),
+                  Text("point".tr, style: TextStyle(fontSize: 13, fontWeight: FontWeight.w400)),
                   SliderTheme(
                     data: SliderTheme.of(context).copyWith(
                       activeTrackColor: AppColors.primary,
@@ -1088,11 +1088,11 @@ class _TicketingWidgetState extends State<TicketingWidget> {
               borderRadius: BorderRadius.circular(8),
             ),
             child: Row(
-              children: const [
+              children: [
                 Icon(Icons.confirmation_num, color: AppColors.primary),
                 SizedBox(width: 8),
                 Text(
-                  "Ticketing",
+                  "ticketing".tr,
                   style: TextStyle(fontWeight: FontWeight.w500, fontSize: 16),
                 ),
               ],
@@ -1109,19 +1109,19 @@ class _TicketingWidgetState extends State<TicketingWidget> {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            const Text("Ticket Price", style: TextStyle(fontWeight: FontWeight.w400, fontSize: 14),),
+            Text("ticketPrice".tr, style: TextStyle(fontWeight: FontWeight.w400, fontSize: 14),),
             const SizedBox(height: 10),
             Row(
               children: [
                 Radio<String>(
-                  value: "Free",
+                  value: "free".tr,
                   groupValue: homeController.ticketType.value,
                   activeColor: AppColors.primary,
                   onChanged: (val) {
                     homeController.ticketType.value = val!;
                   },
                 ),
-                const Text("Free"),
+                Text("free".tr),
                 const SizedBox(width: 20),
                 Radio<String>(
                   value: "Paid",
@@ -1131,7 +1131,7 @@ class _TicketingWidgetState extends State<TicketingWidget> {
                     homeController.ticketType.value = val!;
                   },
                 ),
-                const Text("Paid"),
+                Text("paid".tr),
               ],
             ),
             const SizedBox(height: 10),
@@ -1141,7 +1141,7 @@ class _TicketingWidgetState extends State<TicketingWidget> {
               keyboardType: TextInputType.number,
               decoration: InputDecoration(
                 prefixText: "\$ ",
-                hintText: "Price",
+                hintText: "price".tr,
                 border: OutlineInputBorder(
                   borderRadius: BorderRadius.circular(10),
                   borderSide: BorderSide(color: AppColors.black_03),

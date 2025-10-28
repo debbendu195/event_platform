@@ -145,6 +145,8 @@ class   AppStrings {
   static const String restAreaDescription = "Left side under the shaded tent.";
   static const String notificationTitle = "Sunset Cinema announced Outdoor Movie Night this Friday ";
   static const String notificationTime = "3h";
+  static const String private = "Private";
+  static const String sendMailForSpecificPerson = "Send a mail for specific person.";
   static const String freeEntryPopcorn = "Free Entry + Popcorn!";
   static const String filterEvents = "Filter Events";
   static const String filterTitle = "Event Type";
@@ -175,6 +177,7 @@ class   AppStrings {
   static const String follow = "Follow";
   static const String following = "following";
   static const String followers = "Followers";
+  static const String noFollowersFound = "No followers found";
   static const String followersCount = "45";
   static const String message = "Message";
   static const String aboutBar = "About Bar";
@@ -223,6 +226,7 @@ class   AppStrings {
   static const String yourRating = "Your rating: 🔥";
   static const String viewEvent = "View Event";
   static const String viewMedia = "View Media";
+  static const String mediaAndSocial = "Media & Social";
   static const String ticketInformation = "Ticket Information";
   static const String ticketType = "Ticket Type";
   static const String generalAdmission = "General Admission";
@@ -250,10 +254,15 @@ class   AppStrings {
   static const String description = "Description";
   static const String descriptionHint = "Describe Your Event";
   static const String createPost = "Create Post";
+  static const String groupDetails = "Group Details";
+  static const String publicGroup = "Public Group";
+  static const String eventFeatures = "Event Features";
+  static const String sendInvite = "Send invite";
+  static const String areYouSureLogout = "Are you sure you want to logout?";
 
 
   ///============================ Host part =========================//
-  static const String helloProfileName = "Hello Mehedi";
+  static const String helloProfileName = "Hello";
   static const String helloDescription = "Event Host";
   static const String events = "3 Events";
   static const String totalAttendance = "Total Attendance";
@@ -306,7 +315,7 @@ class   AppStrings {
   static const String group = "Group";
   static const String chatroom = "Chatroom";
   static const String photographyLovers = "Photography Lovers";
-  static const String members = "1,243 members";
+  static const String members = "members";
   static const String techConference = "Tech Conference 2023";
   static const String join = "Join";
   static const String summerMusicFestival = "Summer Music Festival";
@@ -320,6 +329,7 @@ class   AppStrings {
   static const String pushNotifications = "Push notifications";
   static const String privacyPolicy = "Privacy Policy";
   static const String language = "Language";
+  static const String chooseLanguages = "Choose Languages";
   static const String termsAndCondition = "Terms & Condition";
   static const String supportAndFeedback = "Support & Feedback";
   static const String addPaymentSetup = "Add Payment Setup";
@@ -336,7 +346,12 @@ class   AppStrings {
   static const String spanish = "Spanish";
   static const String lgbo = "Lgbo";
   static const String host = "Host";
+  static const String  noNotificationsFound = "No notifications found.";
   static const String noImage = "No Image";
+  static const String ticketsHistory = "No Image";
+  static const String eventsCheckIn = "Events Check-In";
+  static const String pleaseShowQrToStartEvent = "Please show the QR to start Event";
+  static const String logoutYourAccount = "Logout Your Account";
 
 
 }

@@ -21,7 +21,7 @@ class _LanguageSelectorState extends State<LanguageScreen> {
     "English",
     "French",
     "Spanish",
-    "Igbo",
+    "Chinese",
   ];
 
   @override
@@ -35,7 +35,7 @@ class _LanguageSelectorState extends State<LanguageScreen> {
     } else if (savedLang == 'es') {
       selectedLang = "Spanish";
     } else if (savedLang == 'ig') {
-      selectedLang = "Igbo";
+      selectedLang = "Chinese";
     } else {
       selectedLang = "English";
     }
@@ -48,7 +48,7 @@ class _LanguageSelectorState extends State<LanguageScreen> {
         return 'fr';
       case 'Spanish':
         return 'es';
-      case 'Igbo':
+      case 'Chinese':
         return 'ig';
       default:
         return 'en';

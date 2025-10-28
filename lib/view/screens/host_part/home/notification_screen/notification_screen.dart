@@ -46,7 +46,7 @@ class _NotificationScreenState extends State<NotificationScreen> {
     return CustomGradient(
       child: Scaffold(
         backgroundColor: Colors.transparent,
-        appBar: CustomRoyelAppbar(leftIcon: true, titleName: AppStrings.notification),
+        appBar: CustomRoyelAppbar(leftIcon: true, titleName: 'notification'.tr),
 
         body: Obx(() {
           if (controller.isNotificationLoading.value) {
@@ -54,7 +54,7 @@ class _NotificationScreenState extends State<NotificationScreen> {
           }
 
           if (controller.notificationList.isEmpty) {
-            return const Center(child: Text("No notifications found.", style: TextStyle(color: Colors.white)));
+            return  Center(child: Text('noNotificationsFound'.tr, style: TextStyle(color: Colors.black)));
           }
 
 

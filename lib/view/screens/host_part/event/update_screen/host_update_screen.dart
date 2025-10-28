@@ -247,9 +247,9 @@ class HostUpdateScreen extends StatelessWidget {
     return CustomGradient(
       child: Scaffold(
         backgroundColor: Colors.transparent,
-        appBar: const CustomRoyelAppbar(
+        appBar: CustomRoyelAppbar(
           leftIcon: true,
-          titleName: "updateEvent",
+          titleName: "updateEvent".tr,
         ),
         body: SingleChildScrollView(
           child: Padding(
@@ -261,21 +261,21 @@ class HostUpdateScreen extends StatelessWidget {
                   /// Event Title
                   CustomFormCard(
                     title: "myEvent".tr,
-                    hintText: "eventNameHint",
+                    hintText: "eventNameHint".tr,
                     controller: homeController.updateTitleController.value,
                   ),
 
                   /// Description
                   CustomFormCard(
-                    title: "description",
-                    hintText: "descriptionHint",
+                    title: "description".tr,
+                    hintText: "descriptionHint".tr,
                     maxLine: 4,
                     controller:
                     homeController.updateDescriptionController.value,
                   ),
 
                   CustomText(
-                    text: 'uploadCoverImage',
+                    text: 'uploadCoverImage'.tr,
                     color: AppColors.black,
                     fontWeight: FontWeight.w500,
                     fontSize: 16.w,
@@ -330,9 +330,9 @@ class HostUpdateScreen extends StatelessWidget {
                    debugPrint("hi ${homeController.selectedDate.value}");
                    return  CustomFormCard(
                      onTap: () => homeController.pickDate(),
-                     title: "Date",
+                     title: "date".tr,
                      readOnly: true,
-                     hintText: "dateHint",
+                     hintText: "dateHint".tr,
                      suffixIcon: Icon(Icons.calendar_month, color: AppColors.primary),
                      controller: TextEditingController(text: homeController.formattedDate), // shows selected date
                      validator: (value) {
@@ -351,9 +351,9 @@ class HostUpdateScreen extends StatelessWidget {
                       Flexible(
                         child: CustomFormCard(
                           onTap: () => homeController.pickStartTime(),
-                          title: "startTime",
+                          title: "startTime".tr,
                           readOnly: true,
-                          hintText: "startTime",
+                          hintText: "startTime".tr,
                           controller: TextEditingController(
                             text: homeController.formattedStartTime,
                           ),
@@ -365,9 +365,9 @@ class HostUpdateScreen extends StatelessWidget {
                       Flexible(
                         child: CustomFormCard(
                           onTap: () => homeController.pickEndTime(),
-                          title: "endTime",
+                          title: "endTime".tr,
                           readOnly: true,
-                          hintText: "endTime",
+                          hintText: "endTime".tr,
                           controller: TextEditingController(
                             text: homeController.formattedEndTime,
                           ),
@@ -380,8 +380,8 @@ class HostUpdateScreen extends StatelessWidget {
 
                   /// Location
                   Obx(() => CustomFormCard(
-                    title: "location",
-                    hintText: "locationHint",
+                    title: "location".tr,
+                    hintText: "locationHint".tr,
                     controller: homeController.locationController.value,
                     onChanged: (value) {
                       if (value.isNotEmpty) {
@@ -403,7 +403,7 @@ class HostUpdateScreen extends StatelessWidget {
                               'Error', 'errorEventId');
                         }
                       },
-                      title: 'saveChanges',
+                      title: 'saveChanges'.tr,
                       fillColor: AppColors.primary,
                     ),
                   ),

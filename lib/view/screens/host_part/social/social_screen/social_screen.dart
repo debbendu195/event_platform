@@ -272,7 +272,7 @@ class _SocialScreenState extends State<SocialScreen> {
                                             child: CustomTextField(
                                               fillColor: Colors.transparent,
                                               fieldBorderRadius: 30,
-                                              hintText: 'createPost?'.tr,
+                                              hintText: 'createPost'.tr,
                                               readOnly: true,
                                               onTap: () {
                                                 Get.toNamed(

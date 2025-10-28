@@ -134,7 +134,7 @@ class DmProfileScreen extends StatelessWidget {
                       Get.toNamed(AppRoutes.dmEditProfileScreen);
                     },
                     child: CustomText(
-                      text: 'Edit Profile',
+                      text: 'editProfile'.tr,
                       fontSize: 16,
                       fontWeight: FontWeight.w500,
                     ),
@@ -144,7 +144,7 @@ class DmProfileScreen extends StatelessWidget {
                       Get.toNamed(AppRoutes.dmTicketScannerPage);
                     },
                     child: CustomText(
-                      text: 'Tickets',
+                      text: 'tickets'.tr,
                       fontSize: 16,
                       fontWeight: FontWeight.w500,
                     ),
@@ -154,7 +154,7 @@ class DmProfileScreen extends StatelessWidget {
                       Get.toNamed(AppRoutes.ticketsHistory);
                     },
                     child: CustomText(
-                      text: 'Ticket History',
+                      text: 'ticketHistory'.tr,
                       fontSize: 16,
                       fontWeight: FontWeight.w500,
                     ),
@@ -165,7 +165,7 @@ class DmProfileScreen extends StatelessWidget {
                       Get.toNamed(AppRoutes.eventHistory);
                     },
                     child: CustomText(
-                      text: 'Event History',
+                      text: 'eventHistory'.tr,
                       fontSize: 16,
                       fontWeight: FontWeight.w500,
                     ),
@@ -177,7 +177,7 @@ class DmProfileScreen extends StatelessWidget {
                           // Get.toNamed(AppRoutes.privacyScreen);
                         },
                         child: CustomText(
-                          text: 'Push notification',
+                          text: 'pushNotifications'.tr,
                           fontSize: 16,
                           fontWeight: FontWeight.w500,
                         ),
@@ -193,7 +193,7 @@ class DmProfileScreen extends StatelessWidget {
                       Get.toNamed(AppRoutes.dmPrivacyScreen);
                     },
                     child: CustomText(
-                      text: 'Privacy Policy',
+                      text: 'privacyPolicy'.tr,
                       fontSize: 16,
                       fontWeight: FontWeight.w500,
                     ),
@@ -204,7 +204,7 @@ class DmProfileScreen extends StatelessWidget {
                       Get.toNamed(AppRoutes.dmTermsConditionScreen);
                     },
                     child: CustomText(
-                      text: 'Terms & Condition',
+                      text: 'termsAndCondition'.tr,
                       fontSize: 16,
                       fontWeight: FontWeight.w500,
                     ),
@@ -214,7 +214,17 @@ class DmProfileScreen extends StatelessWidget {
                       Get.toNamed(AppRoutes.dmChangePasswordScreen);
                     },
                     child: CustomText(
-                      text: 'Change Password',
+                      text: 'changePassword'.tr,
+                      fontSize: 16,
+                      fontWeight: FontWeight.w500,
+                    ),
+                  ),
+                  TextButton(
+                    onPressed: () {
+                      Get.toNamed(AppRoutes.dmLanguageScreen);
+                    },
+                    child: CustomText(
+                      text: 'language'.tr,
                       fontSize: 16,
                       fontWeight: FontWeight.w500,
                     ),
@@ -234,7 +244,7 @@ class DmProfileScreen extends StatelessWidget {
                       Get.toNamed(AppRoutes.dmFollowersScreen);
                     },
                     child: CustomText(
-                      text: 'Followers',
+                      text: 'followers'.tr,
                       fontSize: 16,
                       fontWeight: FontWeight.w500,
                     ),
@@ -261,8 +271,8 @@ class DmProfileScreen extends StatelessWidget {
                             width: MediaQuery.sizeOf(context).width,
                             child: CustomShowDialog(
                               textColor: AppColors.black,
-                              title: "Logout Your Account",
-                              discription: "Are you sure you want to Logout ?",
+                              title: "logoutYourAccount".tr,
+                              discription: "areYouSureLogout".tr,
                               showColumnButton: true,
                               showCloseButton: true,
                               rightOnTap: () {
@@ -279,7 +289,7 @@ class DmProfileScreen extends StatelessWidget {
                       );
                     },
                     child: CustomText(
-                      text: 'Logout',
+                      text: 'logout'.tr,
                       fontSize: 16,
                       fontWeight: FontWeight.w500,
                       color: AppColors.green,

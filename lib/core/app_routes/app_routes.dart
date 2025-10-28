@@ -45,7 +45,6 @@ import '../../view/screens/thrillseekers_part/home_screen/view/dm_live_event_det
 import '../../view/screens/thrillseekers_part/home_screen/view/dm_upcoming_details/dm_upcoming_details.dart';
 import '../../view/screens/thrillseekers_part/home_screen/view/dm_upcoming_event_screen/dm_upcoming_event_screen.dart';
 import '../../view/screens/thrillseekers_part/home_screen/view/nearby_restaurants_screen/nearby_restaurants_screen.dart';
-import '../../view/screens/thrillseekers_part/home_screen/view/qr_confirm/qr_confirm.dart';
 import '../../view/screens/thrillseekers_part/home_screen/view/restaurant_details_page/restaurant_details_page.dart';
 import '../../view/screens/thrillseekers_part/home_screen/view/venue_facility/venue_facility.dart';
 import '../../view/screens/thrillseekers_part/home_screen/widget/Create_post_live/create_post_live.dart';
@@ -54,6 +53,7 @@ import '../../view/screens/thrillseekers_part/profile/view/change_pass_screen/dm
 import '../../view/screens/thrillseekers_part/profile/view/dm_ticket_scanner_page/dm_ticket_scanner_page.dart';
 import '../../view/screens/thrillseekers_part/profile/view/edit_profile_screen/dm_edit_profile_screen.dart';
 import '../../view/screens/thrillseekers_part/profile/view/event_history/event_history.dart';
+import '../../view/screens/thrillseekers_part/profile/view/language_screen/dm_language_screen.dart';
 import '../../view/screens/thrillseekers_part/profile/view/privacy_screen/dm_privacy_screen.dart';
 import '../../view/screens/thrillseekers_part/profile/view/profile_screen/dm_profile_screen.dart';
 import '../../view/screens/thrillseekers_part/profile/view/terms_condition_screen/dm_terms_condition_screen.dart';
@@ -138,6 +138,7 @@ class AppRoutes {
   static const String personProfileScreen = '/PersonProfileScreen';
   static const String dmFollowersScreen = '/DmFollowersScreen';
   static const String uploadScreen = '/UploadScreen';
+  static const String dmLanguageScreen = '/DmLanguageScreen';
 
   static List<GetPage> routes = [
     ///===========================Authentication==========================
@@ -214,5 +215,6 @@ class AppRoutes {
     GetPage(name: personProfileScreen, page: () => PersonProfileScreen()),
     GetPage(name: dmFollowersScreen, page: () => DmFollowersScreen()),
     GetPage(name: uploadScreen, page: () => UploadScreen()),
+    GetPage(name: dmLanguageScreen, page: () => DmLanguageScreen()),
   ];
 }

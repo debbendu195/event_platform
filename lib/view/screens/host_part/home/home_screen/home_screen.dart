@@ -89,12 +89,12 @@ class HomeScreen extends StatelessWidget {
                           children: [
                             CustomText(
                               text:
-                              "${'hello'.tr}, ${profileController.userProfileModel.value.name}",
+                              "${'helloProfileName'.tr}, ${profileController.userProfileModel.value.name}",
                               fontSize: 16.w,
                               fontWeight: FontWeight.w500,
                             ),
                             CustomText(
-                              text: 'eventHost'.tr,
+                              text: 'helloDescription'.tr,
                             ),
                           ],
                         ),

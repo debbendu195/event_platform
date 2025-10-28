@@ -32,7 +32,7 @@ class DmHomeScreen extends StatelessWidget {
     String getGreeting() {
       final hour = DateTime.now().hour;
       if (hour > 4 && hour < 12) {
-        return "gooMorning";
+        return "gooMorning".tr;
       } else if (hour > 11 && hour < 17) {
         return "Good Afternoon";
       }else if (hour > 16 && hour < 22) {

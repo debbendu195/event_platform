@@ -1,6 +1,7 @@
 import 'package:event_platform/utils/app_images/app_images.dart';
 import 'package:event_platform/view/components/custom_royel_appbar/custom_royel_appbar.dart';
 import 'package:flutter/material.dart';
+import 'package:get/get.dart';
 import '../../../../../components/custom_gradient/custom_gradient.dart';
 import '../../../../../components/custom_image/custom_image.dart';
 import '../../../../../components/custom_text/custom_text.dart';
@@ -18,7 +19,7 @@ class _QrConfirmState extends State<DmTicketScannerPage> {
     return CustomGradient(
       child: Scaffold(
         backgroundColor: Colors.transparent,
-        appBar:CustomRoyelAppbar(leftIcon: true, titleName: "Events Check-In",),
+        appBar:CustomRoyelAppbar(leftIcon: true, titleName: "eventsCheckIn".tr,),
          body: Padding(
            padding: const EdgeInsets.symmetric(horizontal: 10),
            child: Center(
@@ -28,7 +29,7 @@ class _QrConfirmState extends State<DmTicketScannerPage> {
                CustomImage(imageSrc: AppImages.qrImage),
                 SizedBox(height: 45,),
                 CustomText(
-                  text: "Please show the QR to start Event",
+                  text: "pleaseShowQrToStartEvent".tr,
                   fontSize: 16,
                   fontWeight: FontWeight.w700,
                 ),

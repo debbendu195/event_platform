@@ -217,7 +217,7 @@ class ProfileScreen extends StatelessWidget {
                           child: CustomShowDialog(
                             textColor: AppColors.black,
                             title: "logoutYourAccount".tr,
-                            discription: "Are you sure you want to Logout ?".tr,
+                            discription: "areYouSureLogout".tr,
                             showColumnButton: true,
                             showCloseButton: true,
                             rightOnTap: () {

@@ -29,7 +29,7 @@ class CreatePostScreen extends StatelessWidget {
           crossAxisAlignment: CrossAxisAlignment.start,
           mainAxisAlignment: MainAxisAlignment.start,
           children: [
-            CustomRoyelAppbar(leftIcon: true, titleName: "Create Post".tr),
+            CustomRoyelAppbar(leftIcon: true, titleName: "createPost".tr),
             Expanded(
               child: ListView(
                 padding: EdgeInsets.zero,
@@ -196,7 +196,7 @@ class CreatePostScreen extends StatelessWidget {
                             onTap: () {
                               controller.createPost();
                             },
-                            title: "Post".tr,
+                            title: "post".tr,
                             fillColor: AppColors.primary,
                           )),
                           SizedBox(height: 20.h),
