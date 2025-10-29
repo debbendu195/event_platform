@@ -20,7 +20,7 @@ class DmLiveEvent extends StatelessWidget {
     });
     return CustomGradient(child: Scaffold(
       backgroundColor: Colors.transparent,
-      appBar: CustomRoyelAppbar(leftIcon: true, titleName: "Live Event",),
+      appBar: CustomRoyelAppbar(leftIcon: true, titleName: "liveEvent".tr,),
       body:
       Obx(() {
         if (dmHomeController.rxLiveEventRequestStatus.value == Status.loading) {

@@ -24,7 +24,7 @@ class DmUpcomingEventScreen extends StatelessWidget {
     return CustomGradient(
       child: Scaffold(
         backgroundColor: Colors.transparent,
-        appBar: CustomRoyelAppbar(leftIcon: true, titleName: "Upcoming & Past Events",),
+        appBar: CustomRoyelAppbar(leftIcon: true, titleName: "upcomingAndPastEvents".tr,),
         body: Obx(() {
           if (dmHomeController.rxUpcomingEventRequestStatus.value == Status.loading) {
             return const Center(child: CustomLoader());

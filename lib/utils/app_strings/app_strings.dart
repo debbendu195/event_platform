@@ -352,6 +352,7 @@ class   AppStrings {
   static const String eventsCheckIn = "Events Check-In";
   static const String pleaseShowQrToStartEvent = "Please show the QR to start Event";
   static const String logoutYourAccount = "Logout Your Account";
+  static const String createPostLive = "Create Post Live";
 
 
 }

@@ -150,7 +150,7 @@ class _DmFilterState extends State<DmFilter> {
         child: Scaffold(
       backgroundColor: Colors.transparent,
       appBar: CustomRoyelAppbar(
-        titleName: "Filter Events",
+        titleName: "filterEvents".tr,
         leftIcon: true,
       ),
       body: SingleChildScrollView(

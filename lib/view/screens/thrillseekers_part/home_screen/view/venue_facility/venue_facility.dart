@@ -30,7 +30,7 @@ class VenueFacilityScreen extends StatelessWidget {
     return CustomGradient(
       child: Scaffold(
         backgroundColor: Colors.transparent,
-        appBar: CustomRoyelAppbar(titleName: "Venue Facilities", leftIcon: true),
+        appBar: CustomRoyelAppbar(titleName: "venueFacilities".tr, leftIcon: true),
         body: SingleChildScrollView(
           child: Padding(
             padding: const EdgeInsets.symmetric(horizontal: 16.0),
@@ -38,7 +38,7 @@ class VenueFacilityScreen extends StatelessWidget {
               children: [
                 SizedBox(height: 7),
                 CustomFacilityCard(
-                  title: "Washroom",
+                  title: "washroom".tr,
                   description: getDescription( "washroom"),
                   preicon: CustomImage(imageSrc: AppIcons.washroom),
                   posticonUp: Icon(Icons.keyboard_arrow_down_outlined),
@@ -46,7 +46,7 @@ class VenueFacilityScreen extends StatelessWidget {
                 ),
                 SizedBox(height: 7),
                 CustomFacilityCard(
-                  title: "Hand Wash Station",
+                  title: "handWashStation".tr,
                   description: getDescription("handwashstation"),
                   preicon: CustomImage(imageSrc: AppIcons.hand),
                   posticonUp: Icon(Icons.keyboard_arrow_down_outlined),
@@ -54,7 +54,7 @@ class VenueFacilityScreen extends StatelessWidget {
                 ),
                 SizedBox(height: 7),
                 CustomFacilityCard(
-                  title: "Smoking Zone",
+                  title: "smokingZone".tr,
                   description: getDescription("smokingzone"),
                   preicon: CustomImage(imageSrc: AppIcons.smoking),
                   posticonUp: Icon(Icons.keyboard_arrow_down_outlined),
@@ -62,7 +62,7 @@ class VenueFacilityScreen extends StatelessWidget {
                 ),
                 SizedBox(height: 7),
                 CustomFacilityCard(
-                  title: "Food Court",
+                  title: "foodCourt".tr,
                   description: getDescription("foorcount"),
                   preicon: CustomImage(imageSrc: AppIcons.food),
                   posticonUp: Icon(Icons.keyboard_arrow_down_outlined),
@@ -70,7 +70,7 @@ class VenueFacilityScreen extends StatelessWidget {
                 ),
                 SizedBox(height: 7),
                 CustomFacilityCard(
-                  title: "Rest Area",
+                  title: "restArea".tr,
                   description: getDescription("restarea"),
                   preicon: CustomImage(imageSrc: AppIcons.rest),
                   posticonUp: Icon(Icons.keyboard_arrow_down_outlined),

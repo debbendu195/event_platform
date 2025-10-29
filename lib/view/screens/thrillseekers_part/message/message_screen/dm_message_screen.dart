@@ -42,7 +42,7 @@ class DmMessageScreen extends StatelessWidget {
     return CustomGradient(
       child: Scaffold(
         backgroundColor: Colors.transparent,
-        appBar: CustomRoyelAppbar(leftIcon: false, titleName: "message"),
+        appBar: CustomRoyelAppbar(leftIcon: false, titleName: "message".tr),
 
         body: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
@@ -51,7 +51,7 @@ class DmMessageScreen extends StatelessWidget {
             Padding(
               padding: const EdgeInsets.all(10.0),
               child: CustomTextField(
-                hintText: "search",
+                hintText: "search".tr,
                 fillColor: Colors.transparent,
                 hintStyle: TextStyle(color: AppColors.black_80),
                 textEditingController: searchController,

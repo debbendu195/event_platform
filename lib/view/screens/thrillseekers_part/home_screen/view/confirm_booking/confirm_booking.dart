@@ -39,7 +39,7 @@ class ConfirmBooking extends StatelessWidget {
     return CustomGradient(
       child: Scaffold(
         backgroundColor: Colors.transparent,
-        appBar: CustomRoyelAppbar(leftIcon: true, titleName: "Confirm Booking"),
+        appBar: CustomRoyelAppbar(leftIcon: true, titleName: "confirmBooking".tr),
         body: SingleChildScrollView(
           child: Column(
             children: [
@@ -82,7 +82,7 @@ class ConfirmBooking extends StatelessWidget {
                                 CustomImage(imageSrc: AppIcons.ticket),
                                 SizedBox(width: 8),
                                 CustomText(
-                                  text: "Ticket Information",
+                                  text: "ticketInformation".tr,
                                   fontSize: 13.6,
                                   fontWeight: FontWeight.w500,
                                 ),
@@ -102,7 +102,7 @@ class ConfirmBooking extends StatelessWidget {
                                     mainAxisAlignment: MainAxisAlignment.start,
                                     children: [
                                       CustomText(
-                                        text: "Quantity",
+                                        text: "quantity".tr,
                                         fontWeight: FontWeight.w400,
                                         fontSize: 14,
                                         color: AppColors.primary,
@@ -124,7 +124,7 @@ class ConfirmBooking extends StatelessWidget {
                                   children: [
                                     SizedBox(width: 8),
                                     CustomText(
-                                      text: "Price per Ticket",
+                                      text: "pricePerTicket".tr,
                                       fontWeight: FontWeight.w400,
                                       fontSize: 14,
                                       color: AppColors.primary,
@@ -153,9 +153,9 @@ class ConfirmBooking extends StatelessWidget {
                                 child: CustomLiveComment(
                                   isPreIcon: true,
                                   isTrue: true,
-                                  title: "Price per Ticket",
+                                  title: "pricePerTicket".tr,
                                   title2: "\$${totalPrice}",
-                                  subtitle: "Includes all fees",
+                                  subtitle: "includesAllFees".tr,
                                   fontWeight: FontWeight.w500,
                                   fontSize: 14,
                                   fontWeight3: FontWeight.w400,
@@ -188,7 +188,7 @@ class ConfirmBooking extends StatelessWidget {
                                   : dmHomeController.paymentGetMethodStripe(totalPrise: totalPrice,selectedMethod: selectedMethod, ticketCount: ticket,)
                               );
                             },
-                            title: "Confirm & Pay \$ ${totalPrice}",
+                            title: "confirmAndPay \$ ${totalPrice}".tr,
                             fontWeight: FontWeight.w600,
                             fontSize: 16,
                             fillColor: AppColors.primary,

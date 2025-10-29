@@ -59,7 +59,7 @@ class GalleryScreen extends StatelessWidget {
         child: Scaffold(
           backgroundColor: Colors.transparent,
           appBar:
-          const CustomRoyelAppbar(leftIcon: true, titleName: "gallery"),
+          CustomRoyelAppbar(leftIcon: true, titleName: "gallery".tr),
           body: SingleChildScrollView(
             padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 24),
             child: Container(
@@ -70,8 +70,8 @@ class GalleryScreen extends StatelessWidget {
               ),
               child: Column(
                 children: [
-                  const CustomText(
-                    text: 'shareYourEventExperience',
+                  CustomText(
+                    text: 'shareYourEventExperience'.tr,
                     fontWeight: FontWeight.w700,
                     fontSize: 24,
                     textAlign: TextAlign.center,
@@ -93,12 +93,12 @@ class GalleryScreen extends StatelessWidget {
                           borderRadius: BorderRadius.circular(53),
                           color: AppColors.primary,
                         ),
-                        child: const Row(
+                        child:  Row(
                           mainAxisAlignment: MainAxisAlignment.center,
                           children: [
                             Icon(Icons.upload_file, color: AppColors.white),
                             CustomText(
-                              text: 'uploadPhotosVideos',
+                              text: 'uploadPhotosVideos'.tr,
                               left: 5,
                               fontSize: 16,
                               fontWeight: FontWeight.w500,
@@ -116,8 +116,8 @@ class GalleryScreen extends StatelessWidget {
                   Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      const CustomText(
-                        text: 'category',
+                      CustomText(
+                        text: 'category'.tr,
                         fontSize: 16,
                         fontWeight: FontWeight.w500,
                       ),

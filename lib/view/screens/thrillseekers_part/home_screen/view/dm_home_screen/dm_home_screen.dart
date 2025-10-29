@@ -34,11 +34,11 @@ class DmHomeScreen extends StatelessWidget {
       if (hour > 4 && hour < 12) {
         return "gooMorning".tr;
       } else if (hour > 11 && hour < 17) {
-        return "Good Afternoon";
+        return "goodAfternoon";
       }else if (hour > 16 && hour < 22) {
-        return "Good Evening";
+        return "goodEvening";
       } else {
-        return "goodNight";
+        return "goodNight".tr;
       }
     }
 
@@ -108,7 +108,7 @@ class DmHomeScreen extends StatelessWidget {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               CustomText(
-                text: 'findEvent',
+                text: 'findEvent'.tr,
                 textAlign: TextAlign.left,
                 fontSize: 24,
                 fontWeight: FontWeight.w600,
@@ -116,7 +116,7 @@ class DmHomeScreen extends StatelessWidget {
               SizedBox(height: 16),
 
               CustomTextField(
-                hintText: 'exploreEvents',
+                hintText: 'exploreEvents'.tr,
                 hintStyle: TextStyle(color: AppColors.black_80),
                 fieldBorderRadius: 15,
                 fieldBorderColor: AppColors.white,
@@ -140,7 +140,7 @@ class DmHomeScreen extends StatelessWidget {
                         child: Row(
                           children: [
                             Icon(Icons.menu_rounded,size: 18,),
-                            CustomText(text: "eventFilters",fontSize: 18,fontWeight: FontWeight.w400,),
+                            CustomText(text: "eventFilters".tr,fontSize: 18,fontWeight: FontWeight.w400,),
                             Icon(Icons.keyboard_arrow_down_outlined,size: 18,),
                           ],
                         ),
@@ -162,7 +162,7 @@ class DmHomeScreen extends StatelessWidget {
                         child: Row(
                           children: [
                             SizedBox(width: 30),
-                            CustomText(text: "non-Events",fontSize: 18,fontWeight: FontWeight.w400,),
+                            CustomText(text: "non-Events".tr,fontSize: 18,fontWeight: FontWeight.w400,),
                           ],
                         ),
                       ),
@@ -173,7 +173,7 @@ class DmHomeScreen extends StatelessWidget {
               SizedBox(height: 5),
               Obx(() => RichText(
                 text: TextSpan(
-                  text: 'findEventsNear',
+                  text: 'findEventsNear'.tr,
                   style: TextStyle(color: AppColors.black, fontSize: 16.w, fontWeight: FontWeight.w400),
                   children: [
                     TextSpan(
@@ -193,7 +193,7 @@ class DmHomeScreen extends StatelessWidget {
                       Get.toNamed(AppRoutes.dmLiveScreen);
                     },
                     child: CustomText(
-                      text: "liveEvent",
+                      text: "liveEvent".tr,
                       fontSize: 14.w,
                       fontWeight: FontWeight.w600,
                       color: AppColors.black_80,
@@ -206,7 +206,7 @@ class DmHomeScreen extends StatelessWidget {
                       Get.toNamed(AppRoutes.dmUpcomingEventScreen);
                     },
                     child: CustomText(
-                      text: "uPComingLive",
+                      text: "uPComingLive".tr,
                       fontSize: 14.w,
                       fontWeight: FontWeight.w600,
                       color: AppColors.black_80,

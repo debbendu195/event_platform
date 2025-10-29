@@ -30,7 +30,7 @@ class UploadScreen extends StatelessWidget {
           crossAxisAlignment: CrossAxisAlignment.start,
           mainAxisAlignment: MainAxisAlignment.start,
           children: [
-            const CustomRoyelAppbar(leftIcon: true, titleName: AppStrings.createPost),
+            CustomRoyelAppbar(leftIcon: true, titleName: 'createPost'.tr),
             Expanded(
               child: ListView(
                 padding: EdgeInsets.zero,
@@ -53,7 +53,7 @@ class UploadScreen extends StatelessWidget {
                                     children: [
                                       ListTile(
                                         leading: const Icon(Icons.photo, color: AppColors.primary),
-                                        title: const Text("Upload Photo"),
+                                        title:  Text("uploadPhoto".tr),
                                         onTap: () {
                                           controller.pickImage();
                                           Get.back();
@@ -61,7 +61,7 @@ class UploadScreen extends StatelessWidget {
                                       ),
                                       ListTile(
                                         leading: const Icon(Icons.video_library, color: AppColors.primary),
-                                        title: const Text("Upload Video"),
+                                        title: Text("uploadVideo".tr),
                                         onTap: () {
                                           controller.pickVideo();
                                           Get.back();
@@ -108,14 +108,14 @@ class UploadScreen extends StatelessWidget {
                                       ],
                                     );
                                   } else {
-                                    return const Column(
+                                    return Column(
                                       mainAxisAlignment: MainAxisAlignment.center,
                                       children: [
                                         Icon(Icons.upload_file,
                                             size: 50, color: Color(0xff96C9B8)),
                                         CustomText(
                                           top: 10,
-                                          text: AppStrings.uploadAPhotoOrVideo,
+                                          text: 'uploadAPhotoOrVideo'.tr,
                                           fontWeight: FontWeight.w400,
                                           fontSize: 16,
                                           color: AppColors.primary,
@@ -130,8 +130,8 @@ class UploadScreen extends StatelessWidget {
 
                           SizedBox(height: 20.h),
                           CustomFormCard(
-                              title: AppStrings.caption,
-                              hintText: AppStrings.writeCaption,
+                              title: 'caption'.tr,
+                              hintText: 'writeCaption'.tr,
                               maxLine: 4,
                               controller: controller.contentController),
                           //Content Type
@@ -155,7 +155,7 @@ class UploadScreen extends StatelessWidget {
                             onTap: () {
                               controller.createFavoritePost(eventId);
                             },
-                            title: AppStrings.post,
+                            title: 'post'.tr,
                             fillColor: AppColors.primary,
                           )),
                           SizedBox(height: 20.h),

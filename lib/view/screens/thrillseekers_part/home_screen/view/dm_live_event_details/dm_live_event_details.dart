@@ -39,7 +39,7 @@ class DmLiveEventDetails extends StatelessWidget {
     return CustomGradient(
       child: Scaffold(
         backgroundColor: Colors.transparent,
-        appBar: CustomRoyelAppbar(leftIcon: true, titleName: 'Live Details'),
+        appBar: CustomRoyelAppbar(leftIcon: true, titleName: 'liveDetails'.tr),
         body: SingleChildScrollView(
           padding: EdgeInsets.symmetric(vertical: 10, horizontal: 10),
           child: Obx(() {
@@ -114,7 +114,7 @@ class DmLiveEventDetails extends StatelessWidget {
                                         Icon(Icons.group),
                                         SizedBox(width: 5),
                                         CustomText(
-                                          text: 'Joined',
+                                          text: 'joined'.tr,
                                           fontSize: 16,
                                           fontWeight: FontWeight.w700,
                                         ),
@@ -144,7 +144,7 @@ class DmLiveEventDetails extends StatelessWidget {
                                           ),
                                           SizedBox(width: 5),
                                           CustomText(
-                                            text: 'Invite',
+                                            text: 'invite'.tr,
                                             color: AppColors.white,
                                             fontSize: 16,
                                             fontWeight: FontWeight.w700,
@@ -191,7 +191,7 @@ class DmLiveEventDetails extends StatelessWidget {
                                   ),
                                   alignment: Alignment.center,
                                   child: CustomText(
-                                    text: 'Venue Facility',
+                                    text: 'venueFacility'.tr,
                                     fontSize: 14,
                                     fontWeight: FontWeight.w500,
                                   ),
@@ -219,7 +219,7 @@ class DmLiveEventDetails extends StatelessWidget {
                                   onTap: () {
                                     Get.toNamed(AppRoutes.createPostLive,arguments: {"eventId": event.id});
                                   },
-                                  hintText: 'Write Something....',
+                                  hintText: 'writeSomething'.tr,
                                   hintStyle: TextStyle( color: AppColors.black_80,),
                                   fillColor: Colors.transparent,
                                   fieldBorderColor: Colors.black,
@@ -251,7 +251,7 @@ class DmLiveEventDetails extends StatelessWidget {
                                 color: AppColors.red,
                               ),
                               CustomText(
-                                text: 'Live Comments',
+                                text: 'liveComments'.tr,
                                 fontSize: 16,
                                 fontWeight: FontWeight.w600,
                                 left: 5,
@@ -314,7 +314,7 @@ class DmLiveEventDetails extends StatelessWidget {
                                 Expanded(
                                   child: CustomTextField(
                                     fillColor: AppColors.greyLight,
-                                    hintText: 'Write a comment',
+                                    hintText: 'writeComment'.tr,
                                     inputTextStyle: TextStyle(color: AppColors.black),
                                     hintStyle: TextStyle(color: AppColors.black),
                                     fieldBorderRadius: 15,

@@ -27,7 +27,7 @@ class FavouriteScreen extends StatelessWidget {
         backgroundColor: Colors.transparent,
         appBar:  CustomRoyelAppbar(
           leftIcon: false,
-          titleName: "favorite",
+          titleName: "favorite".tr,
         ),
         body: Padding(
           padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 10),

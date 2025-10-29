@@ -31,7 +31,7 @@ class CreatePostLive extends StatelessWidget {
           crossAxisAlignment: CrossAxisAlignment.start,
           mainAxisAlignment: MainAxisAlignment.start,
           children: [
-            const CustomRoyelAppbar(leftIcon: true, titleName: "Create Post Live"),
+            CustomRoyelAppbar(leftIcon: true, titleName: "createPostLive".tr),
             Expanded(
               child: ListView(
                 padding: EdgeInsets.zero,
@@ -63,7 +63,7 @@ class CreatePostLive extends StatelessWidget {
                                       : null,
                                 ),
                                 child: dmHomeController.selectedImage.value == null
-                                    ? const Column(
+                                    ? Column(
                                   mainAxisAlignment:
                                   MainAxisAlignment.center,
                                   children: [
@@ -72,7 +72,7 @@ class CreatePostLive extends StatelessWidget {
                                         color: Color(0xff96C9B8)),
                                     CustomText(
                                       top: 10,
-                                      text: 'Upload a photo or video',
+                                      text: 'uploadAPhotoOrVideo'.tr,
                                       fontWeight: FontWeight.w400,
                                       fontSize: 16,
                                       color: AppColors.primary,
@@ -86,13 +86,13 @@ class CreatePostLive extends StatelessWidget {
                           SizedBox(height: 20.h),
 
                           CustomFormCard(
-                              title: AppStrings.caption,
-                              hintText: AppStrings.writeCaption,
+                              title: 'caption'.tr,
+                              hintText: 'writeCaption'.tr,
                               maxLine: 4,
                               controller: dmHomeController.captionController),
                           CustomFormCard(
-                              title: AppStrings.eventNameLocation,
-                              hintText: AppStrings.eventNameLocationDes,
+                              title: 'eventNameLocation'.tr,
+                              hintText: 'eventNameLocationDes'.tr,
                               maxLine: 1,
                               controller: dmHomeController.locationNameController),
                           // Use controller
@@ -110,8 +110,8 @@ class CreatePostLive extends StatelessWidget {
                                   mainAxisAlignment:
                                   MainAxisAlignment.spaceBetween,
                                   children: [
-                                    const Text(
-                                      "Tag People (Optional)",
+                                    Text(
+                                      "tagPeople".tr,
                                       style: TextStyle(
                                           fontSize: 14,
                                           fontWeight: FontWeight.w500),
@@ -161,7 +161,7 @@ class CreatePostLive extends StatelessWidget {
                                           fieldBorderColor: Colors.black26,
                                           inputTextStyle:
                                           const TextStyle(color: Colors.black),
-                                          hintText: AppStrings.enterName,
+                                          hintText: 'enterName'.tr,
                                           hintStyle: const TextStyle(
                                               color: AppColors.primary),
                                         )),
@@ -179,8 +179,8 @@ class CreatePostLive extends StatelessWidget {
                                         padding: const EdgeInsets.symmetric(
                                             vertical: 14, horizontal: 20),
                                       ),
-                                      child: const CustomText(
-                                        text: "Add",
+                                      child: CustomText(
+                                        text: "add".tr,
                                         fontSize: 16,
                                         color: AppColors.white_50,
                                       ),
@@ -198,7 +198,7 @@ class CreatePostLive extends StatelessWidget {
                             onTap: () {
                               dmHomeController.createPost();
                             },
-                            title: "Post",
+                            title: "post".tr,
                             fillColor: AppColors.primary,
                           ),
                           ),

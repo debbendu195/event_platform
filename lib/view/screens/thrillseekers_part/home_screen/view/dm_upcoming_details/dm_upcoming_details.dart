@@ -37,7 +37,7 @@ class DmUpcomingDetails extends StatelessWidget {
     return CustomGradient(
       child: Scaffold(
         backgroundColor: Colors.transparent,
-        appBar: const CustomRoyelAppbar(leftIcon: true, titleName: "Details Page",),
+        appBar: CustomRoyelAppbar(leftIcon: true, titleName: "detailsPage".tr,),
         body: SingleChildScrollView(
           padding: const EdgeInsets.symmetric(horizontal: 10),
           child: Obx((){
@@ -124,8 +124,8 @@ class DmUpcomingDetails extends StatelessWidget {
                                           color: AppColors.white,
                                         ),
                                         const SizedBox(width: 5),
-                                        const CustomText(
-                                          text: 'Invite',
+                                        CustomText(
+                                          text: 'invite'.tr,
                                           color: AppColors.white,
                                           fontSize: 16,
                                           fontWeight: FontWeight.w700,
@@ -148,7 +148,7 @@ class DmUpcomingDetails extends StatelessWidget {
                                     ),
                                     alignment: Alignment.center,
                                     child: CustomText(
-                                      text: 'Venue Facility',
+                                      text: 'venueFacility'.tr,
                                       fontSize: 14,
                                       fontWeight: FontWeight.w500,
                                     ),
@@ -224,7 +224,7 @@ class DmUpcomingDetails extends StatelessWidget {
                       },
                       height: 70,
                       fillColor: AppColors.primary,
-                      title: "Book a ticket",
+                      title: "bookTicket".tr,
                       fontSize: 16,
                       fontWeight: FontWeight.w600,
                     ),

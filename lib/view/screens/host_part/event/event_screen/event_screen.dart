@@ -80,15 +80,15 @@ class EventScreen extends StatelessWidget {
                           eventController.totalEvents.value == 0
                           ? "..."
                           : eventController.totalEvents.value.toString(),
-                      title: "Events",
+                      title: "events".tr,
                     ),
-                    const EventPointCard(
+                    EventPointCard(
                       point: "315",
-                      title: "Total\nAttendance",
+                      title: "totalAttendance".tr,
                     ),
-                    const EventPointCard(
+                    EventPointCard(
                       point: "5.1",
-                      title: "Ratings",
+                      title: "ratings".tr,
                     ),
                   ],
                 )),
@@ -105,7 +105,7 @@ class EventScreen extends StatelessWidget {
                     return Center(
                       child: CustomText(
                         text:
-                        "No events found for '${eventController.tabNames[eventController.currentIndex.value]}'.",
+                        "noEventsFoundFor'${eventController.tabNames[eventController.currentIndex.value]}'".tr,
                         color: AppColors.primary,
                         fontSize: 16.sp,
                       ),
